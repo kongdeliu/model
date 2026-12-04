@@ -53,6 +53,7 @@ class userData(BaseModel):
 @tool(args_schema=userData)
 def get_user_info(user_id:str,query:str) -> str:
       "获取用户信息"
+      user_data = tool_runtime.get_user_data(user_id)
       return "用户信息"
 
 store = InMemoryStore()
