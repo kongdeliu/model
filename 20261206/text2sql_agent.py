@@ -18,7 +18,7 @@ from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel, Field
 from typing import Literal, TypedDict
 
-load_dotenv()
+load_dotenv(r"D:\project\model\.venv\pyvenv.cfg")
 
 # ---------- 配置 ----------
 MYSQL_CONFIG = {
@@ -53,7 +53,7 @@ CREATE TABLE IF NOT EXISTS images (
 
 # ---------- LLM ----------
 def get_llm():
-    model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    model = os.getenv("LLM_MODEL", "deepseek-flash")
     api_key = os.getenv("LLM_API_KEY") or os.getenv("OPENAI_API_KEY")
     base_url = os.getenv("LLM_BASE_URL") or None
     if not api_key:
@@ -247,7 +247,7 @@ def build_graph():
 
 
 graph = build_graph()
-
+graph.get_graph().draw_mermaid_png(output_file_path="./gr.png")
 
 # ---------- 入口 ----------
 def main():

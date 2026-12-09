@@ -77,3 +77,6 @@ if tool_name == "get_weather":
       for chunk in graph.stream({"messages": [{"role":"user","content":"北京天气"}]},
                                  config={"configurable": {"thread_id": "123"}}):
             print(chunk, end="\n")
+            
+else:
+      last_msg = 
