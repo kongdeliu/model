@@ -275,4 +275,4 @@ from ragas.testset import TestsetGenerator  # 也可自动生成测试集
 
 ---
 
-*注：文中示例模型以 Ollama 本地部署为主（`qwen3-embedding:0.6b` 嵌入、`qwen3:8b` 生成），向量库从 ChromaDB（轻量）到 Milvus（企业级）进阶。*
+
