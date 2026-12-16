@@ -411,7 +411,7 @@ if __name__ == "__main__":
         {
             "role": "tool",
             "tool_call_id": "call_001",
-            "content": "示例工具结果。" * 10000,
+            "content": "示例工具结果。" * 100,
         },
         {"role": "assistant", "content": "这是示例回复。"},
     ]
